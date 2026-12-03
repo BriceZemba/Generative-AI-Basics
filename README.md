@@ -52,8 +52,8 @@ Pour une analyse approfondie des méthodologies utilisées, des métriques de pe
 Pour cloner ce projet et explorer les notebooks :
 
 ```bash
-git clone https://github.com/votre-username/votre-repo.git
-cd votre-repo
+(https://github.com/BriceZemba/Generative-AI-Basics.git)
+cd Generative-AI-Basics
 pip install -r requirements.txt
 
 ```
